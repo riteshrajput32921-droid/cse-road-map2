@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1st Year CSE Student Roadmap</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111827, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #2563eb;
+            margin-bottom: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 13px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .roadmap {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            padding: 20px;
+            border-radius: 12px;
+            background: #eff6ff;
+            border-left: 5px solid #2563eb;
+        }
+
+        .card h3 {
+            color: #1d4ed8;
+            margin-bottom: 10px;
+        }
+
+        .goal {
+            background: #ecfdf5;
+            border-left: 5px solid #10b981;
+            padding: 18px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+
+        .warning {
+            background: #fff7ed;
+            border-left: 5px solid #f97316;
+            padding: 18px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            th, td {
+                padding: 9px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>💻 1st Year CSE Student Roadmap</h1>
+    <p>Daily Timetable + Programming + Academics + Skills</p>
+</header>
+
+<div class="container">
+
+    <!-- DAILY TIMETABLE -->
+    <div class="section">
+        <h2>📅 Daily Timetable</h2>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+                <th>Goal</th>
+            </tr>
+
+            <tr>
+                <td>6:00 – 6:30 AM</td>
+                <td>Wake Up + Freshen Up</td>
+                <td>Start the day fresh</td>
+            </tr>
+
+            <tr>
+                <td>6:30 – 7:15 AM</td>
+                <td>🏃 Exercise / Walking</td>
+                <td>Health & concentration</td>
+            </tr>
+
+            <tr>
+                <td>7:15 – 8:00 AM</td>
+                <td>Breakfast + Get Ready</td>
+                <td>Prepare for college</td>
+            </tr>
+
+            <tr>
+                <td>9:00 AM – 6:00 PM</td>
+                <td>🏫 College</td>
+                <td>Classes / Labs</td>
+            </tr>
+
+            <tr>
+                <td>6:00 – 7:00 PM</td>
+                <td>Rest + Snacks</td>
+                <td>Relax</td>
+            </tr>
+
+            <tr>
+                <td>7:00 – 8:00 PM</td>
+                <td>📚 College Subjects</td>
+                <td>Revise today's lessons</td>
+            </tr>
+
+            <tr>
+                <td>8:00 – 8:45 PM</td>
+                <td>🍽️ Dinner</td>
+                <td>Break</td>
+            </tr>
+
+            <tr>
+                <td>8:45 – 9:45 PM</td>
+                <td>💻 Programming</td>
+                <td>C / Python / Java practice</td>
+            </tr>
+
+            <tr>
+                <td>9:45 – 10:15 PM</td>
+                <td>🧠 Problem Solving</td>
+                <td>Logic + Coding questions</td>
+            </tr>
+
+            <tr>
+                <td>10:15 – 10:30 PM</td>
+                <td>📋 Plan Tomorrow</td>
+                <td>Set 3 important tasks</td>
+            </tr>
+
+            <tr>
+                <td>10:30 PM</td>
+                <td>😴 Sleep</td>
+                <td>7–8 hours of sleep</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- WEEKLY PLAN -->
+    <div class="section">
+        <h2>🗓️ Weekly Study Plan</h2>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Academic Study</th>
+                <th>Programming</th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>Maths</td>
+                <td>C Programming</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>Physics / Science</td>
+                <td>Programming Problems</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>Computer Fundamentals</td>
+                <td>Python</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>Maths</td>
+                <td>C Programming</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>Other CSE Subjects</td>
+                <td>Problem Solving</td>
+            </tr>
+
+            <tr>
+                <td>Saturday</td>
+                <td>Weekly Revision</td>
+                <td>Mini Project</td>
+            </tr>
+
+            <tr>
+                <td>Sunday</td>
+                <td>Test + Backlog</td>
+                <td>GitHub / Project / Revision</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- ROADMAP -->
+    <div class="section">
+        <h2>🚀 1st Year CSE Roadmap</h2>
+
+        <div class="roadmap">
+
+            <div class="card">
+                <h3>Month 1–2</h3>
+                <ul>
+                    <li>Learn C basics</li>
+                    <li>Variables & data types</li>
+                    <li>Operators</li>
+                    <li>if/else</li>
+                    <li>Loops</li>
+                    <li>Basic mathematics</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Month 3–4</h3>
+                <ul>
+                    <li>Functions</li>
+                    <li>Arrays</li>
+                    <li>Strings</li>
+                    <li>Pointers basics</li>
+                    <li>Structures</li>
+                    <li>Practice 50+ problems</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Month 5–6</h3>
+                <ul>
+                    <li>Python basics</li>
+                    <li>OOP concepts</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Basic JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Month 7–8</h3>
+                <ul>
+                    <li>Data Structures basics</li>
+                    <li>Stack</li>
+                    <li>Queue</li>
+                    <li>Linked List</li>
+                    <li>Searching</li>
+                    <li>Sorting</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Month 9–10</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>Web development</li>
+                    <li>Build small projects</li>
+                    <li>Learn SQL basics</li>
+                    <li>Improve problem solving</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Month 11–12</h3>
+                <ul>
+                    <li>Build 2–3 projects</li>
+                    <li>Revise C & Python</li>
+                    <li>Practice DSA</li>
+                    <li>Create GitHub profile</li>
+                    <li>Prepare for 2nd year</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- TARGETS -->
+    <div class="section">
+        <h2>🎯 1st Year Targets</h2>
+
+        <div class="goal">
+            <strong>Programming:</strong>
+            Complete C + Python fundamentals.
+        </div>
+
+        <div class="goal">
+            <strong>DSA:</strong>
+            Understand basic data structures and solve beginner problems.
+        </div>
+
+        <div class="goal">
+            <strong>Web Development:</strong>
+            Learn HTML, CSS and basic JavaScript.
+        </div>
+
+        <div class="goal">
+            <strong>Projects:</strong>
+            Build at least 3 small projects.
+        </div>
+
+        <div class="goal">
+            <strong>GitHub:</strong>
+            Upload your projects and coding practice regularly.
+        </div>
+
+        <div class="goal">
+            <strong>Academics:</strong>
+            Revise every day's college topics instead of waiting for exams.
+        </div>
+    </div>
+
+
+    <!-- DAILY RULES -->
+    <div class="section">
+        <h2>🔥 Rules for CSE Success</h2>
+
+        <ul>
+            <li>Code for at least 1 hour every day.</li>
+            <li>Never skip programming for more than 2 days.</li>
+            <li>Revise college subjects on the same day.</li>
+            <li>Practice problems instead of only watching tutorials.</li>
+            <li>Build projects after learning each major skill.</li>
+            <li>Use Sunday for revision and clearing backlog.</li>
+            <li>Keep your phone away during study sessions.</li>
+            <li>Sleep 7–8 hours every night.</li>
+        </ul>
+
+        <div class="warning">
+            <strong>⚠️ Important:</strong>
+            Don't try to learn C, C++, Java, Python, Web Development and
+            DSA all at the same time. Build your skills step-by-step.
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>💻 1st Year CSE → Strong Fundamentals → Projects → DSA → 2nd Year Ready</p>
+</footer>
+
+</body>
+</html>
